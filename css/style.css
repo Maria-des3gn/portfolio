@@ -1,0 +1,135 @@
+#ISSES{
+    width: 100%;
+     transform: rotate(7.25deg);
+     transition: transform 0.5s ease;
+     
+}
+#loopiss{
+   position:absolute; 
+   width: 200px;
+   left: 676px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 200px;
+}
+#ABC{
+    width: 100%;
+     transform: rotate(31.95deg);   
+      transition: transform 0.5s ease; 
+}
+
+#loopabc{
+   position:absolute; 
+   width: 200px;
+   left: 4480px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 300px;
+}
+
+#London{
+    width: 100%;
+     transform: rotate(11.77deg);
+      transition: transform 0.5s ease;
+}
+#looplondon{
+   position:absolute; 
+   width: 200px;
+   left: 1458px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 400px;
+}
+
+#Musik{
+    width: 100%;
+    transform: rotate(11.23deg); 
+    transition: transform 0.5s ease;   
+}
+
+#loopmusik{
+   position:absolute; 
+   width: 200px;
+   left: 920px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 300px;
+}
+
+#Paris{
+    width:100%;
+    transform: rotate(25.25deg);
+    transition: transform 0.5s ease;
+     
+}
+#loopparis{
+   position:absolute; 
+   width: 200px;
+   left: 400px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 600px;
+}
+
+#Prepress{
+    width: 100%;
+    transform: rotate(-47.84deg);
+    transition: transform 0.5s ease;
+     
+}
+#loopprepress{
+   position:absolute; 
+   width: 200px;
+   left: 3136px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 700px;
+}
+
+#vorprojekt{
+    width: 100%;
+    transform: rotate(-9.94deg);
+    transition: transform 0.5s ease;
+}
+#loopvorprojekt{
+   position:absolute; 
+   width: 200px;
+   left: 3859px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 700px;
+}
+
+#Zeit{
+    width: 100%;
+     transform: rotate(-20deg);
+      transition: transform 0.5s ease;
+          
+}
+#loopzeit{
+   position:absolute; 
+   width: 200px;
+   left: 2729px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 350px;
+}
+
+#boni{
+    width: 100%;
+    transform: rotate(-9.94deg);
+    transition: transform 0.5s ease;
+     
+}
+#loopboni{
+   position:absolute; 
+   width: 200px;
+   left: 2042px;
+   transition: width 0.5s ease, top 0.5s ease, height 0.5s ease;
+   transform: translate(-50%, -50%);
+   top: 500px;
+}
+
+body{
+    overflow: hidden;
+}
