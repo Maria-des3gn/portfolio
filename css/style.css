@@ -143,10 +143,15 @@ body {
     position: relative;
 }
 
-div[id^="loop"] {
+[id^="loop"] {
     height: auto;
     transition: width 350ms ease-out, top 350ms ease-out;
     will-change: left, top, width;
+}
+
+#loopiss, #loopabc, #looplondon, #loopmusik, #loopparis,
+#loopprepress, #loopvorprojekt, #loopzeit, #loopboni {
+    width: 230px;
 }
 
 #loopiss.ist-fokus,
@@ -162,7 +167,7 @@ div[id^="loop"] {
     z-index: 2;
 }
 
-div[id^="loop"] img {
+[id^="loop"] img {
     display: block;
     height: auto;
     transition: transform 350ms ease-out;
@@ -171,6 +176,74 @@ div[id^="loop"] img {
 
 #ISSES, #ABC, #London, #Musik, #Paris, #Prepress, #vorprojekt, #Zeit, #boni {
     transform: rotate(var(--drehung));
+}
+
+#loopparis {
+    display: block;
+    cursor: pointer;
+}
+
+.paris-titel {
+    position: absolute;
+    top: -28%;
+    left: 4%;
+    width: 132%;
+    height: 132%;
+    overflow: visible;
+    color: #00c943;
+    fill: currentColor;
+    font-family: "Clash Display", sans-serif;
+    font-size: 47px;
+    letter-spacing: 0.5px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 1.2s ease, visibility 1.2s ease;
+}
+
+#loopparis.ist-fokus .paris-titel {
+    opacity: 1;
+    visibility: visible;
+}
+
+@font-face {
+    font-family: "Clash Display";
+    src: url("../fonts/ClashDisplay-Medium.woff") format("woff");
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+}
+
+.seiten-nav {
+    position: fixed;
+    z-index: 10;
+    top: 26px;
+    left: 14px;
+    right: 14px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: start;
+    color: #00c943;
+    font-family: "Clash Display", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    pointer-events: none;
+}
+
+.nav-about {
+    grid-column: 1;
+    justify-self: start;
+}
+
+.nav-projects {
+    grid-column: 3;
+    justify-self: center;
+}
+
+.nav-mail {
+    grid-column: 5;
+    justify-self: end;
 }
 
 

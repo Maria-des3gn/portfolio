@@ -44,8 +44,9 @@ function animation(zeitpunkt) {
     const mitteX = breite / 2;
     const mitteY = hoehe / 2;
     const schleifenBreite = Math.max(5000, breite + 600);
+    const angehaltenesBild = mausBild;
 
-    if (!mausBild) {
+    if (!angehaltenesBild) {
         for (const eintrag of bilder) {
             eintrag.x += bewegung * delta;
             if (eintrag.x > breite + 250) eintrag.x -= schleifenBreite;
@@ -54,9 +55,9 @@ function animation(zeitpunkt) {
     }
 
     // Das Bild, das gerade am nächsten an der Bildschirmmitte ist, wird groß.
-    let fokus = mausBild;
+    let fokus = angehaltenesBild;
     let kleinsterAbstand = fokusAbstand;
-    if (!mausBild) {
+    if (!angehaltenesBild) {
         for (const eintrag of bilder) {
             const abstand = Math.abs(eintrag.x - mitteX);
             if (abstand < kleinsterAbstand) {
@@ -69,7 +70,7 @@ function animation(zeitpunkt) {
     for (const eintrag of bilder) {
         const istFokus = eintrag === fokus;
         eintrag.rahmen.classList.toggle('ist-fokus', istFokus);
-        if (!mausBild) {
+        if (!angehaltenesBild) {
             eintrag.rahmen.style.top = `${istFokus ? mitteY : eintrag.startY}px`;
         }
         eintrag.bild.style.setProperty('--drehung', istFokus ? '0deg' : eintrag.drehung);

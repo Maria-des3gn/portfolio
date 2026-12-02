@@ -6,7 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body> 
+<body>
+    <nav class="seiten-nav" aria-label="Hauptnavigation">
+        <span class="nav-about">About</span>
+        <span class="nav-projects">Projects</span>
+        <span class="nav-mail">Mail</span>
+    </nav>
+
     <div id="loopiss"><img src="Bilder/Iss eshomepage1.jpg" id="ISSES" alt="ISSES"/>
     </div>
      <div id="loopabc"><img src="Bilder/hapekhomepage.jpg" id="ABC" alt="ABC"/>
@@ -15,8 +21,17 @@
     </div>
         <div id="loopmusik"><img src="Bilder/masterhomepage.jpg" id="Musik" alt="Musik"/>
     </div>
-        <div id="loopparis"> <img src="Bilder/Parishomepage1.jpg" id="Paris" alt="Paris"/>
-    </div>
+        <a id="loopparis" href="Bilder/Parishomepage1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Paris-Projekt in einem neuen Tab öffnen">
+            <img src="Bilder/Parishomepage1.jpg" id="Paris" alt="Paris"/>
+            <svg class="paris-titel" viewBox="0 0 600 600" aria-hidden="true">
+                <defs>
+                    <path id="paris-titel-pfad" d="M 190 70 A 255 255 0 0 1 535 365" />
+                </defs>
+                <text>
+                    <textPath href="#paris-titel-pfad">Volontaire/Volontaire</textPath>
+                </text>
+            </svg>
+        </a>
         <div id="loopprepress"><img src="Bilder/prpresshomepage1.jpg" id="Prepress" alt="Prepress"/>
     </div>
         <div id="loopvorprojekt"><img src="Bilder/vorprojekthomepage1.jpg" id="vorprojekt" alt="Vorprojekt"/>
