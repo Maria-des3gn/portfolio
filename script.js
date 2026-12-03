@@ -28,10 +28,9 @@ let letzterZeitpunkt = 0;
 let mausBild = null;
 
 function weichesWiggle(sekunden, phase, frequenz, staerke) {
-    const grundWelle = Math.sin(2 * Math.PI * frequenz * sekunden + phase) * 0.55;
-    const zweiteWelle = Math.sin(2 * Math.PI * frequenz * 0.67 * sekunden + phase * 1.7 + 2.1) * 0.3;
-    const dritteWelle = Math.sin(2 * Math.PI * frequenz * 1.31 * sekunden + phase * 2.3 + 0.8) * 0.15;
-    return staerke * (grundWelle + zweiteWelle + dritteWelle);
+    const grundWelle = Math.sin(2 * Math.PI * frequenz * sekunden + phase) * 0.8;
+    const langsameWelle = Math.sin(2 * Math.PI * frequenz * 0.45 * sekunden + phase * 1.4 + 1.2) * 0.2;
+    return staerke * (grundWelle + langsameWelle);
 }
 
 for (const eintrag of bilder) {
@@ -63,9 +62,9 @@ function animation(zeitpunkt) {
 
             if (!reduzierteBewegung) {
                 const sekunden = zeitpunkt / 1000;
-                const frequenz = 0.5 + (index % 3 - 1) * 0.035;
-                const xWiggle = weichesWiggle(sekunden, eintrag.wigglePhase, frequenz, 80);
-                const yWiggle = weichesWiggle(sekunden, eintrag.wigglePhase + 1.2, frequenz * 0.86, 40);
+                const frequenz = 0.2 + (index % 3 - 1) * 0.015;
+                const xWiggle = weichesWiggle(sekunden, eintrag.wigglePhase, frequenz, 18);
+                const yWiggle = weichesWiggle(sekunden, eintrag.wigglePhase + 1.2, frequenz * 0.86, 9);
                 eintrag.rahmen.style.setProperty('--wiggle-x', `${xWiggle.toFixed(2)}px`);
                 eintrag.rahmen.style.setProperty('--wiggle-y', `${yWiggle.toFixed(2)}px`);
             }

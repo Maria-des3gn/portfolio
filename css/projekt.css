@@ -24,7 +24,7 @@ html {
     background: var(--rose);
 }
 
-body.paris-page {
+body.projekt-page {
     min-height: 100vh;
     margin: 0;
     overflow-x: hidden;
@@ -83,9 +83,9 @@ body.paris-page {
 
 .intro {
     display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-columns: 1fr;
     gap: clamp(16px, 2vw, 28px);
-    align-items: center;
+    align-items: top;
     min-height: clamp(300px, 38vw, 480px);
     margin-top: clamp(24px, 4vw, 58px);
     margin-bottom: clamp(38px, 5vw, 72px);
@@ -93,22 +93,22 @@ body.paris-page {
 
 .intro-copy {
     grid-column: 1;
+    grid-row: 1;
     width: 100%;
     margin: 0;
     padding-left: 14%;
     font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(16px, 2.2vw, 26px);
     line-height: 1.4;
-}
-
-.copy-break {
-    display: none;
+    padding-top: 24vw;
+    padding-right: 16.5vw;
 }
 
 .intro-title {
-    grid-column: 2;
+    grid-column: 1;
+    grid-row: 1;
     display: block;
-    width: 100%;
+    width: 48%;
     height: auto;
     aspect-ratio: 1;
     overflow: hidden;
@@ -117,6 +117,11 @@ body.paris-page {
     font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(100px, 13vw, 155px);
     letter-spacing: 0.01em;
+    justify-self: end;
+}
+
+.copy-break {
+    display: none;
 }
 
 .gallery {

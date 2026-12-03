@@ -191,6 +191,16 @@ body {
     cursor: pointer;
 }
 
+#loopzeit {
+    display: block;
+    cursor: pointer;
+}
+
+#loopvorprojekt {
+    display: block;
+    cursor: pointer;
+}
+
 .paris-titel {
     position: absolute;
     top: -28%;
