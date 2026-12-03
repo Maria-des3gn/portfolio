@@ -152,6 +152,12 @@ body {
 #loopiss, #loopabc, #looplondon, #loopmusik, #loopparis,
 #loopprepress, #loopvorprojekt, #loopzeit, #loopboni {
     width: 230px;
+    transform: translate(
+        calc(-50% + var(--wiggle-x, 0px)),
+        calc(-50% + var(--wiggle-y, 0px))
+    );
+    transition: width 600ms cubic-bezier(0.22, 1, 0.36, 1),
+                top 600ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 #loopiss.ist-fokus,
@@ -176,7 +182,9 @@ body {
 
 #ISSES, #ABC, #London, #Musik, #Paris, #Prepress, #vorprojekt, #Zeit, #boni {
     transform: rotate(var(--drehung));
+    transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
 }
+
 
 #loopparis {
     display: block;
