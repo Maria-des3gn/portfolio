@@ -22,28 +22,31 @@ body.vorprojekt-page {
 }
 
 .vorprojekt-intro {
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
-    align-items: center;
-    min-height: clamp(210px, 22vw, 300px);
-    padding: 12px 0 20px;
+    position: relative;
+    min-height: 1183px;
 }
 
 .vorprojekt-copy {
-    grid-column: 1;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 84%;
     margin: 0;
     padding-left: 8%;
     padding-right: 3%;
     color: #00c943;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(13px, 1.1vw, 17px);
+    font-size: 40px;
     line-height: 1.3;
 }
 
 .vorprojekt-title {
-    grid-column: 2;
+    position: absolute;
+    top: 50%;
+    right: 2%;
+    transform: translateY(-50%);
     display: block;
-    width: 100%;
+    width: 34%;
     height: auto;
     aspect-ratio: 1 / 1.25;
     overflow: hidden;
@@ -89,12 +92,10 @@ body.vorprojekt-page {
     }
 
     .vorprojekt-intro {
-        min-height: 190px;
-        grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+        min-height: 1183px;
     }
 
     .vorprojekt-copy {
-        font-size: 11px;
         line-height: 1.28;
     }
 

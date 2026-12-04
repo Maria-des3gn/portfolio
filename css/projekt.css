@@ -33,6 +33,42 @@ body.projekt-page {
     font-family: "Clash Display", sans-serif;
 }
 
+.projekt-page .seiten-nav {
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: start;
+    width: 100%;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--green);
+    font-family: "Clash Display", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.projekt-page .nav-about {
+    grid-column: 1;
+    justify-self: start;
+}
+
+.projekt-page .nav-projects {
+    grid-column: 3;
+    justify-self: center;
+    color: inherit;
+    text-decoration: none;
+}
+
+.projekt-page .nav-mail {
+    grid-column: 5;
+    justify-self: end;
+    color: inherit;
+    text-decoration: none;
+}
+
 .page-width {
     width: min(calc(100% - 2 * var(--side-space)), var(--page-width));
     margin-inline: auto;

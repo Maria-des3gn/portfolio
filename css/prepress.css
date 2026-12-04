@@ -1,0 +1,132 @@
+body.prepress-page {
+    background: #fff;
+}
+
+.prepress-content {
+    width: min(calc(100% - 32px), 1440px);
+    margin-inline: auto;
+}
+
+.prepress-hero,
+.prepress-image {
+    margin: 0;
+}
+
+.prepress-hero {
+    padding-top: 22px;
+}
+
+.prepress-hero img,
+.prepress-image img,
+.prepress-image video {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.prepress-intro {
+    position: relative;
+    min-height: 1183px;
+    margin-bottom: 0;
+}
+
+.prepress-copy {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 84%;
+    margin: 0;
+    padding-left: 8%;
+    color: #00c943;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    line-height: 1.32;
+}
+
+.prepress-title {
+    position: absolute;
+    top: 50%;
+    right: 2%;
+    transform: translateY(-50%);
+    display: block;
+    width: 34%;
+    height: auto;
+    overflow: visible;
+    fill: #00c943;
+    color: #00c943;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(90px, 12vw, 150px);
+}
+
+.prepress-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(28px, 4vw, 56px);
+    padding-bottom: 40px;
+}
+
+.prepress-image--small {
+    width: 58%;
+}
+
+.prepress-image--wide {
+    width: 100%;
+}
+
+.prepress-image--right {
+    width: 58%;
+    margin-left: auto;
+}
+
+.prepress-image--small img,
+.prepress-image--right img {
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+@media (max-width: 620px) {
+    .prepress-content {
+        width: calc(100% - 32px);
+    }
+
+    .prepress-hero {
+        padding-top: 22px;
+    }
+
+    .prepress-intro {
+        min-height: 1183px;
+        margin-bottom: 0;
+    }
+
+    .prepress-copy {
+        width: 78%;
+        padding-left: 8%;
+        line-height: 1.28;
+    }
+
+    .prepress-title {
+        top: 50%;
+        transform: translateY(-50%);
+        right: 1%;
+        width: 36%;
+        font-size: 70px;
+    }
+
+    .prepress-gallery {
+        gap: 28px;
+        padding-bottom: 28px;
+    }
+
+    .prepress-image--small,
+    .prepress-image--right {
+        width: 58%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .prepress-video video {
+        animation: none;
+    }
+}

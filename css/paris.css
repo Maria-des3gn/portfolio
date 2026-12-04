@@ -1,0 +1,32 @@
+.paris-page .intro {
+    position: relative;
+    display: block;
+    min-height: 1183px;
+    margin: 0;
+}
+
+.paris-page .intro-copy {
+    position: absolute;
+    top: 50%;
+    left: 6%;
+    width: 84%;
+    margin: 0;
+    padding: 0;
+    transform: translateY(-50%);
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.paris-page .intro-title {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 620px) {
+    .paris-page .intro {
+        min-height: 1183px;
+        margin: 0;
+    }
+}

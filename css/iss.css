@@ -1,0 +1,79 @@
+.iss-content {
+    width: 100%;
+    margin-inline: auto;
+}
+
+.iss-hero,
+.iss-media {
+    margin: 0;
+}
+
+.iss-hero {
+    padding-top: 14px;
+}
+
+.iss-hero img,
+.iss-media video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.65;
+    object-fit: cover;
+    mix-blend-mode: multiply;
+}
+
+.iss-intro {
+    position: relative;
+    min-height: 1183px;
+}
+
+.iss-copy {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 86%;
+    margin: 0;
+    padding-left: 8%;
+    color: #00c943;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.iss-title {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 2%;
+    display: block;
+    width: 32%;
+    height: auto;
+    overflow: visible;
+    fill: #00c943;
+    color: #00c943;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(90px, 12vw, 150px);
+}
+
+.iss-gallery {
+    padding-bottom: 32px;
+}
+
+@media (max-width: 620px) {
+    .iss-intro {
+        min-height: 1183px;
+    }
+
+    .iss-copy {
+        width: 88%;
+        padding-left: 8%;
+        line-height: 1.3;
+    }
+
+    .iss-title {
+        top: 5px;
+        right: 1%;
+        width: 32%;
+        font-size: 67px;
+    }
+}
